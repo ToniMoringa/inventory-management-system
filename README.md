@@ -11,7 +11,7 @@ A Flask-based REST API with a CLI frontend for managing retail inventory. Integr
 
 ## CLI Commands
 
-``bash
+```bash
 # View all inventory items
 python cli.py list
 
@@ -26,11 +26,5 @@ python cli.py delete 2
 
 # Fetch product from OpenFoodFacts by barcode
 python cli.py fetch 3017620422003
-
-```bash
-python cli.py list-items
-python cli.py add-item "Organic Honey" --brand "Nature's" --stock 25 --price 8.99
-python cli.py update-item 1 --stock 30
-python cli.py delete-item 2
-python cli.py fetch-external 3017620422003
 ```
+
